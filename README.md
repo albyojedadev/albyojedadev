@@ -42,4 +42,4 @@ Senior Narrative Designer and Digital Product Creator (+25 years in film, animat
 - X: [x.com/AlbyOjeda](https://x.com/AlbyOjeda)
 - Instagram: [instagram.com/alby_ojeda](https://www.instagram.com/alby_ojeda/)
 - Wikipedia: [es.wikipedia.org/wiki/Alby_Ojeda](https://es.wikipedia.org/wiki/Alby_Ojeda)
-- IMDb: [imdb.com/name/nm10515363](https://www.imdb.com/name/nm10515363/)
+- IMDb: [https://www.imdb.com/es-es/name/nm2423264/](https://www.imdb.com/es-es/name/nm2423264/)
